@@ -11,7 +11,7 @@
 | `settings/` | settings.json（已脱敏: TOKEN/KEY/SECRET/PASSWORD 类值替换为 ***REDACTED***） | - |
 | `tools/` | 同步脚本与守护脚本（自举入仓） | - |
 
-**LAST_SYNC: 2026-11-17T12:06:43Z (UTC)**
+**LAST_SYNC: 2026-12-11T03:07:22Z (UTC)**
 
 ## 恢复 / 重启
 
